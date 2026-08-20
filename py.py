@@ -12,4 +12,4 @@ prices=pd.DataFrame({
 })
 finaldf=pd.merge(orders,prices,on='City')
 print(finaldf)
-print(finaldf.to_csv('final_report.csv',index=False)) nu-blip
+print(finaldf.to_csv('final_report.csv',index=False)) 
